@@ -16,6 +16,7 @@ header {
     display: flex;
     justify-content: space-between;
     padding: 20px 10px;
+
 }
 
 .nav-link1 {
@@ -242,12 +243,23 @@ select {
 }
 
 .pics {
+    margin-top: 40px;
     display: flex;
     justify-content: space-evenly;
+
 }
 
 .pic1 img {
-    border-radius: 10px;
+    position: relative;
+    border-radius: 16px;
+}
+
+.badge {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    background: green;
+
 }
 
 .pic1 h4 {
@@ -282,16 +294,96 @@ select {
     color: #999;
 }
 
-.shop-grid img{
+.pic2 {
+    border-radius: 10px;
+}
+
+.pic2 img {
+    position: relative;
+    border-radius: 16px;
+}
+
+.badge1 {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    background: red;
+
+}
+
+.pic3 img {
+    border-radius: 16px;
+}
+
+.pic4 img {
+    border-radius: 16px;
+}
+
+.shop-grid {
     display: grid;
     border: 1px solid;
-    grid-template-columns: 2fr 2fr;
-    margin-top: 70px;
-    /* grid-template-rows: 1fr 2fr; */
-    /* gap: 5px; */
-    /* padding: 20px; */
+    grid-template-columns: 2fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    /* height: 500px; */
+}
 
+.item1 {
+    grid-row: 1/4x;
+}
 
+.item {
+    position: relative;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.section h1 {
+    margin-top: 50px;
+    text-align: center;
+    font-family: "DM Sans", sans-serif;
+    font-size: 40px;
+    font-weight: 500;
+    line-height: 48px;
+    color: rgb(16, 16, 16);
+    margin-bottom: 10px;
+
+}
+
+.section p {
+    text-align: center;
+    font-family: "DM Sans", sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 28px;
+    color: rgb(105, 110, 115);
+    margin-bottom: 30px;
+}
+
+.pictures {
+    display: flex;
+    justify-content: space-evenly;
+    border-radius: 10px;
+
+}
+
+.photo1 img {
+    border-radius: 10px;
+}
+
+.photo2 img {
+    border-radius: 10px;
+}
+
+.photo3 img {
+    border-radius: 10px;
+}
+
+.photo4 img {
+    border-radius: 10px;
+}
+
+.photo5 img {
+    border-radius: 10px;
 }
 
 
@@ -409,6 +501,10 @@ select {
         position: relative;
         left: 420px;
     }
+
+    .photo5 {
+        display: none;
+    }
 }
 
 
@@ -444,6 +540,14 @@ select {
     }
 }
 
+@media(max-width:1003px) {
+    .photo4 {
+        display: none;
+    }
+}
+
+
+
 @media(max-width:999px) {
     .logo {
         position: relative;
@@ -463,7 +567,7 @@ select {
 @media(max-width:987px) {
 
     .pics {
-        justify-content: space-between;
+        justify-content: space-around;
     }
 
     .pic1 {
@@ -476,7 +580,9 @@ select {
 
     .pic3 {
         width: 250px;
+        display: none;
     }
+
 }
 
 @media(max-width:913px) {
@@ -522,6 +628,12 @@ select {
     }
 }
 
+@media(max-width:735px) {
+    .photo3 img {
+        display: none;
+    }
+}
+
 @media(max-width:717px) {
     .text h3 {
         /* font-size: 70px; */
@@ -531,6 +643,39 @@ select {
     .text button {
         position: relative;
         right: -250px;
+    }
+}
+
+@media(max-width:681px) {
+    .pics {
+        justify-content: space-around;
+    }
+
+    .pic1 {
+        width: 200px;
+    }
+
+    .image4 {
+        display: none;
+    }
+
+    .pic2 {
+        width: 180px;
+        display: none;
+    }
+
+
+}
+
+@media(max-width:569px) {
+    .logo {
+        position: relative;
+        left: -0px;
+    }
+
+    .text button {
+        position: relative;
+        left: 170px;
     }
 }
 
@@ -560,6 +705,41 @@ select {
     .image {
         width: 120%;
     }
+
+    .icon2 {
+        margin-right: 30px;
+    }
+
+    .icon4 {
+        margin-right: 30px;
+    }
+
+    .pictures {
+        display: flex;
+        justify-content: space-around;
+    }
+}
+
+@media(max-width:464px) {
+    .images {
+        padding-left: 50px;
+        justify-content: space-around;
+        gap: 40px;
+    }
+
+    .pictures {
+        padding-left: 50px;
+        justify-content: space-around;
+        gap: 30px;
+    }
+
+    .head {
+        width: 140%;
+    }
+
+    .image {
+        width: 140%;
+    }
 }
 
 @media(max-width:435px) {
@@ -573,5 +753,117 @@ select {
 
     .icons {
         margin-left: 70px;
+    }
+}
+
+@media(max-width:430px) {
+    .head {
+        width: 160%;
+    }
+
+    .image {
+        width: 160%;
+    }
+
+    .logo {
+        position: relative;
+        left: 80px;
+    }
+
+    .images {
+        gap: 80px;
+    }
+
+    .pictures {
+        gap: 100px;
+    }
+}
+
+@media(max-width:400px) {
+    .image4 {
+        display: none;
+    }
+
+    .logo {
+        position: relative;
+        right: -30px;
+    }
+
+    .text h3 {
+        width: 90%;
+    }
+
+
+
+    .sea h1 {
+        text-align: center;
+    }
+
+    .pic2 {
+        display: none;
+    }
+}
+
+@media(max-width:368px) {
+    .image3 {
+        display: none;
+    }
+
+    .images {
+        justify-content: space-between;
+        gap: 80px;
+    }
+
+    .pictures {
+        justify-content: space-around;
+        gap: 30px;
+    }
+
+    .head {
+        width: 180%;
+    }
+
+    .image {
+        width: 180%;
+    }
+}
+
+@media(max-width:332px) {
+    .head {
+        width: 200%;
+    }
+
+    .image {
+        width: 200%;
+    }
+}
+
+@media(max-width:302px) {
+    .head {
+        width: 220%;
+    }
+
+    .image{
+        width: 220%;
+    }
+
+    .image1 img{
+        width: 250px;
+    }
+
+    .image2 img{
+        width: 250px;
+    }
+
+    .pictures{
+        justify-content: space-around;
+        gap: 70px;
+    }
+    .photo1 img{
+        width: 220px;
+    }
+
+    .photo2 img{
+        width: 220px;
     }
 }
